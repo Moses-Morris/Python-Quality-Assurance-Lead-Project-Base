@@ -15,8 +15,8 @@ def get_greet_message(name):
 
 discord_user = os.getenv("DISCORD_USER")
 if not discord_user:
-    raise ValueError("Environment variable 'DISCORD_USER' is not set")
     print("Please set the 'DISCORD_USER' environment variable and try again.")
+    raise ValueError("Environment variable 'DISCORD_USER' is not set")
 else:
     greet_message = get_greet_message(discord_user)
     print(greet_message)  # Prints the greeting message in uppercase
